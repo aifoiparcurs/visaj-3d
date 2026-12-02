@@ -22,6 +22,7 @@ const prettyMap = {
   "/blog/inca-165-milioane-kac-2024": "/blog/inca-165-milioane-kac-2024.html",
   "/blog/timisoara-competitiva-2040": "/blog/timisoara-competitiva-2040.html",
   "/blog/marca-aifoiparcurs": "/blog/marca-aifoiparcurs.html",
+  "/blog/ai-ul-sta-in-procesul-existent": "/blog/ai-ul-sta-in-procesul-existent.html",
 };
 
 function prettyRoutes() {
@@ -66,6 +67,7 @@ export default defineConfig({
         article2024kac: resolve(root, "blog/inca-165-milioane-kac-2024.html"),
         article2026: resolve(root, "blog/timisoara-competitiva-2040.html"),
         articleAifoiparcurs: resolve(root, "blog/marca-aifoiparcurs.html"),
+        articleProces: resolve(root, "blog/ai-ul-sta-in-procesul-existent.html"),
       },
     },
   },
