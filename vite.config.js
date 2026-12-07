@@ -23,6 +23,7 @@ const prettyMap = {
   "/blog/timisoara-competitiva-2040": "/blog/timisoara-competitiva-2040.html",
   "/blog/marca-aifoiparcurs": "/blog/marca-aifoiparcurs.html",
   "/blog/ai-ul-sta-in-procesul-existent": "/blog/ai-ul-sta-in-procesul-existent.html",
+  "/blog/datele-stau-in-mai-multe-sisteme": "/blog/datele-stau-in-mai-multe-sisteme.html",
 };
 
 function prettyRoutes() {
@@ -68,6 +69,7 @@ export default defineConfig({
         article2026: resolve(root, "blog/timisoara-competitiva-2040.html"),
         articleAifoiparcurs: resolve(root, "blog/marca-aifoiparcurs.html"),
         articleProces: resolve(root, "blog/ai-ul-sta-in-procesul-existent.html"),
+        articleDate: resolve(root, "blog/datele-stau-in-mai-multe-sisteme.html"),
       },
     },
   },
