@@ -24,6 +24,7 @@ const prettyMap = {
   "/blog/marca-aifoiparcurs": "/blog/marca-aifoiparcurs.html",
   "/blog/ai-ul-sta-in-procesul-existent": "/blog/ai-ul-sta-in-procesul-existent.html",
   "/blog/datele-stau-in-mai-multe-sisteme": "/blog/datele-stau-in-mai-multe-sisteme.html",
+  "/blog/ce-verifica-un-control-la-foaia-de-parcurs": "/blog/ce-verifica-un-control-la-foaia-de-parcurs.html",
 };
 
 function prettyRoutes() {
@@ -70,6 +71,7 @@ export default defineConfig({
         articleAifoiparcurs: resolve(root, "blog/marca-aifoiparcurs.html"),
         articleProces: resolve(root, "blog/ai-ul-sta-in-procesul-existent.html"),
         articleDate: resolve(root, "blog/datele-stau-in-mai-multe-sisteme.html"),
+        articleControl: resolve(root, "blog/ce-verifica-un-control-la-foaia-de-parcurs.html"),
       },
     },
   },
