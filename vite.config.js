@@ -25,6 +25,7 @@ const prettyMap = {
   "/blog/ai-ul-sta-in-procesul-existent": "/blog/ai-ul-sta-in-procesul-existent.html",
   "/blog/datele-stau-in-mai-multe-sisteme": "/blog/datele-stau-in-mai-multe-sisteme.html",
   "/blog/ce-verifica-un-control-la-foaia-de-parcurs": "/blog/ce-verifica-un-control-la-foaia-de-parcurs.html",
+  "/blog/ce-invata-o-firma-mica-din-automotive": "/blog/ce-invata-o-firma-mica-din-automotive.html",
 };
 
 function prettyRoutes() {
@@ -72,6 +73,7 @@ export default defineConfig({
         articleProces: resolve(root, "blog/ai-ul-sta-in-procesul-existent.html"),
         articleDate: resolve(root, "blog/datele-stau-in-mai-multe-sisteme.html"),
         articleControl: resolve(root, "blog/ce-verifica-un-control-la-foaia-de-parcurs.html"),
+        articleAutomotive: resolve(root, "blog/ce-invata-o-firma-mica-din-automotive.html"),
       },
     },
   },
